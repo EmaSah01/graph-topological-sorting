@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1770312386 source:c:\users\korisnik\onedrive\desktop\analiza i sinteza\aisa\graf.cpp
+	"graf.h"
+	<stdexcept>
+
+1770311596 c:\users\korisnik\onedrive\desktop\analiza i sinteza\aisa\graf.h
+	<vector>
+	<string>
+	<unordered_set>
+
+1770319130 source:c:\users\korisnik\onedrive\desktop\analiza i sinteza\aisa\main.cpp
+	<iostream>
+	<vector>
+	"graf.h"
+
